@@ -1,0 +1,15 @@
+# Concepts learnt and applied in this project
+- **String Methods (`std::string`):**
+    - `.length()`: Returns the number of characters.
+    - `.empty()`: Returns true if the string has no characters.
+    - `.clear()`: Erases the entire string.
+    - `.append(str)`: Adds a string to the end of another.
+    - `.at(index)`: Returns the character at a specific position.
+    - `.insert(index, str)`: Inserts a string at a specific position.
+    - `.find(str)`: Returns the index of the first occurrence of a substring.
+    - `.erase(index, length)`: Removes a portion of the string.
+- **While Loops (`while`):** Repeats code as long as a condition is true. Good for indefinite repetition (like waiting for valid input).
+- **Do-While Loops (`do...while`):** Repeats code as long as a condition is true, but **always executes the body at least once** before checking the condition. Perfect for menus or "try again" prompts.
+- **For Loops (`for`):** Repeats code a specific number of times. Structure: `for(initialization; condition; increment)`.
+    - **Break:** Exits the loop immediately.
+    - **Continue:** Skips the rest of the current iteration and jumps to the next one.
